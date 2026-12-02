@@ -16,8 +16,8 @@ application:
             allowPasswordOnly: true
 services:
   i-notebook:
-    # upstream: aidenzou/i-notebook:0.19.0
-    image: registry.lazycat.cloud/czyt/aidenzou/i-notebook:463c08b67c171405
+    # upstream: aidenzou/i-notebook:0.19.1
+    image: registry.lazycat.cloud/czyt/aidenzou/i-notebook:e51e460279028d43
     environment:
       - DATABASE_URL=file:/appdata/db/notebook.sqlite
       - AUTH_UNLOCKCODE=lazycat
